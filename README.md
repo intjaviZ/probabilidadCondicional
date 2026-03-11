@@ -33,7 +33,7 @@ cd probabilidadCondicional
 
 ---
 
-# 🐍 Crear un entorno virtual
+# Crear un entorno virtual
 
 Se recomienda usar un **entorno virtual (`venv`)** para evitar conflictos con otras librerías de Python.
 
@@ -79,7 +79,7 @@ source venv/bin/activate
 
 ---
 
-# 📥 Instalar dependencias
+# Instalar dependencias
 
 Una vez activado el entorno virtual, instala las dependencias del proyecto:
 
@@ -89,7 +89,7 @@ pip install -r requirements.txt
 
 ---
 
-# ▶️ Ejecutar la aplicación
+# Ejecutar la aplicación
 
 Para iniciar la aplicación de Streamlit ejecuta:
 
@@ -103,32 +103,42 @@ Después de esto, la aplicación se abrirá automáticamente en tu navegador en:
 http://localhost:8501
 ```
 
-# 📂 Estructura del proyecto
+# Uso de la API de OpenAI
+El uso de la API está sujeto a que quien ejecute el proyecto, tenga su API_KEY
+Usando el estandar de Streamlit para el manejo de variables de entorno, usamos un archivo .toml
+Este archivo llamado secrets.toml se crea dentro de la carpeta .streamlit ubicada en la raiz del proyecto
+La variable que contiene la API_KEY se debe de llamar OPENAI_API_KEY
+
+
+# Estructura del proyecto
 
 ```
 probabilidad/
 │
 ├── app.py
+├── generador_insights.py
 ├── README.md
 ├── .gitignore
 │
 ├── screens/
 │
 ├── datasets/
-└── venv/ (no se sube a GitHub)
+└── venv/
 ```
 
 ---
 
-# 🛠 Tecnologías utilizadas
+# Tecnologías utilizadas
 
 * **Python**
 * **Streamlit**
-* **Plotly / Pandas**
+* **Plotly**
+* **Pandas**
+* **OpenAI**
 * **python-dotenv**
 
 ---
 
-# 📄 Licencia
+# Licencia
 
 Este proyecto se distribuye bajo la licencia MIT.

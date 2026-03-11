@@ -59,7 +59,6 @@ def grafica_temporal(df, lista_fechas):
 
 def grafica_categorica(df, col_seleccionada):
     with st.container(border=True):
-        # col1, col2 = st.columns([1,2], vertical_alignment='center')
         col1, col2 = st.columns([1,2])
         with col1:
             counts = df[col_seleccionada].value_counts()            

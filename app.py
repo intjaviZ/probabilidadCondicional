@@ -1,6 +1,8 @@
 import streamlit as st
 
 st.set_page_config(layout="wide")
+
+
 if "screen" not in st.session_state:
     st.session_state["screen"] = 1
 if "data" not in st.session_state:
